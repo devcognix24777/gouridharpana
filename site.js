@@ -1,9 +1,7 @@
-/* Page behaviors for Hark's component library: the nav, the theme toggle, tables and images. style-gates: data */
 (function () {
   "use strict";
   var doc = document, root = doc.documentElement;
   root.classList.add("js");
-  var LOGO = '<svg width="SIZE" height="SIZE" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="currentColor" d="M25.096 30c-.072 0-.12-.048-.168-.12-4.776-6.384-12.216-10.8-20.736-11.688C4.048 18.168 4 18.096 4 18s.048-.168.192-.192c8.52-.888 15.96-5.304 20.736-11.688.048-.072.096-.12.168-.12s.096.024.168.072A15.02 15.02 0 0 1 31.12 18a15.02 15.02 0 0 1-5.856 11.928c-.072.048-.096.072-.168.072"/></svg>';
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -12,8 +10,6 @@
   }
   function each(a, f) { return (a || []).map(f).join(""); }
   function navLink(s) { return '<a href="#' + esc(s.id) + '" data-for="' + esc(s.id) + '">' + esc(s.getAttribute("data-nav")) + "</a>"; }
-  // A section the page hides (an owner-only one, until the app says who is reading) drops out of
-  // the nav, and comes back when the page shows it. The link's own display is set, since .seg a sets one.
   function syncNav() {
     [].slice.call(doc.querySelectorAll("a[data-for]")).forEach(function (a) {
       var s = doc.getElementById(a.getAttribute("data-for"));
@@ -60,11 +56,7 @@
       var mark = function () { if (im.naturalHeight > im.naturalWidth) im.parentNode.classList.add("is-portrait"); };
       if (im.complete) mark(); else im.addEventListener("load", mark);
     });
-    [].slice.call(doc.querySelectorAll(".hark-mark:empty")).forEach(function (m) { m.innerHTML = LOGO.replace(/SIZE/g, m.getAttribute("data-size") || "20"); });
   }
-
-  // Gives each day of plans a toggle and opens the first day. hark-trip.css shows the toggle, and
-  // closes the other days, only on a phone.
   function dayToggles() {
     [].slice.call(doc.querySelectorAll(".timeline > li")).forEach(function (day, i) {
       var what = day.querySelector(".timeline__what");
@@ -87,13 +79,13 @@
   function behaviors() {
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var btn = doc.getElementById("theme-btn"), mq = window.matchMedia("(prefers-color-scheme: dark)");
-    try { var saved = localStorage.getItem("hark-theme"); if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved); } catch (e) { /* storage blocked: follow the system theme */ }
+    try { var saved = localStorage.getItem("gd-theme"); if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved); } catch (e) { /* storage blocked: follow the system theme */ }
     function current() { var t = root.getAttribute("data-theme"); return t === "light" || t === "dark" ? t : (mq.matches ? "dark" : "light"); }
     function label() { if (btn) btn.setAttribute("aria-label", current() === "dark" ? "Switch to light theme" : "Switch to dark theme"); }
     if (btn) btn.addEventListener("click", function () {
       var next = current() === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      try { localStorage.setItem("hark-theme", next); } catch (e) { /* storage blocked: the choice lasts this visit */ }
+      try { localStorage.setItem("gd-theme", next); } catch (e) { /* storage blocked: the choice lasts this visit */ }
       label();
     });
     label();
