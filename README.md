@@ -1,4 +1,4 @@
-# Gouridharpana Dance Academy — Luxury Edition
+# Gouridharpana Dance Academy
 
 Concept website for **Dr. Kalamandalam Dhanusha Sanyal** and Gouridharpana Dance Academy (Mohiniyattam, Thrissur, Kerala). Guinness World Record: Largest Mohiniyattam Dance, 4,210 dancers, Thrissur, 18 January 2020.
 
