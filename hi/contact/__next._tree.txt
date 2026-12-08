@@ -1,0 +1,8 @@
+:HL["/gouridharpana/_next/static/chunks/3b97e0hjy8viq.css","style"]
+:HL["/gouridharpana/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gouridharpana/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gouridharpana/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"contact","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"hi","s":[]},"h":131120,"c":"$Q2"}]]
+0:{"b":"PaV1ffKgNGbQgQXJ7Wseh","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

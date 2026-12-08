@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://devcognix24777.github.io/gouridharpana/sitemap.xml
