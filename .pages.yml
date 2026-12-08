@@ -1,0 +1,298 @@
+# Pages CMS configuration: https://pagescms.org/docs/configuration/
+# The academy edits content at https://app.pagescms.org (sign in with GitHub, open this repository).
+# Every save commits to `main`, and the GitHub Actions workflow rebuilds and redeploys the site.
+
+media:
+  input: public/images
+  output: /images
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  # ───────────── Site settings ─────────────
+  - name: site
+    label: Site settings
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: name, label: Academy name, type: string }
+      - { name: shortName, label: Short name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: description, label: Description (for search engines), type: text }
+      - name: founder
+        label: Founder
+        type: object
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: role, label: Role, type: string }
+          - { name: instagram, label: Instagram URL, type: string }
+          - { name: instagramHandle, label: Instagram handle, type: string }
+      - name: contact
+        label: Contact details
+        type: object
+        fields:
+          - { name: email, label: Email, type: string }
+          - { name: phone, label: Phone (as displayed), type: string }
+          - { name: phoneHref, label: "Phone for links (+91 and digits)", type: string }
+          - { name: whatsapp, label: "WhatsApp number (digits only, starting 91)", type: string }
+          - { name: landline, label: Landline (as displayed), type: string }
+          - { name: landlineHref, label: Landline for links, type: string }
+          - { name: timings, label: Class timings, type: string }
+      - name: centres
+        label: Centres
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: street, label: Street, type: string }
+          - { name: locality, label: Town or city, type: string }
+          - { name: region, label: State, type: string }
+          - { name: postalCode, label: PIN code, type: string }
+          - { name: country, label: Country code, type: string }
+          - { name: mapQuery, label: Google Maps search text, type: string }
+      - name: social
+        label: Academy social media
+        type: object
+        fields:
+          - { name: instagram, label: Instagram URL, type: string }
+          - { name: instagramHandle, label: Instagram handle, type: string }
+      - name: hero
+        label: Home page hero
+        type: object
+        fields:
+          - { name: image, label: Hero photograph, type: image }
+          - { name: imageAlt, label: Photo description (alt text), type: string }
+          - { name: imageCredit, label: Photo credit, type: string }
+          - { name: videoSrc, label: "Hero video file (optional, e.g. /images/showreel.mp4)", type: string }
+          - { name: videoPoster, label: Video poster image, type: image }
+      - name: admissions
+        label: Admissions
+        type: object
+        fields:
+          - { name: open, label: Admissions open, type: boolean }
+          - { name: note, label: Note shown on course pages, type: text }
+
+  # ───────────── Courses ─────────────
+  - name: courses
+    label: Courses
+    type: file
+    path: content/courses.json
+    format: json
+    fields:
+      - name: courses
+        label: Courses
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "URL slug (lowercase-with-dashes; do not change once published)", type: string }
+          - { name: title, label: Title, type: string }
+          - name: level
+            label: Group
+            type: select
+            options:
+              values: ['Level 1', 'Level 2', 'Level 3', 'Level 4', 'Specialised', 'Format', 'Short format']
+          - { name: summary, label: Summary, type: text }
+          - { name: description, label: Description, type: text }
+          - { name: focus, label: What the course covers, type: string, list: true }
+          - { name: danceForm, label: Dance form, type: string }
+          - { name: eligibility, label: Eligibility, type: string }
+          - { name: ageGroup, label: Age group, type: string }
+          - { name: duration, label: Duration, type: string }
+          - { name: frequency, label: Class frequency, type: string }
+          - { name: outcomes, label: Learning outcomes, type: text }
+          - { name: faculty, label: Faculty, type: string }
+          - { name: fee, label: Fee, type: string }
+          - { name: availability, label: Availability, type: string }
+
+  # ───────────── Events ─────────────
+  - name: events
+    label: Events & workshops
+    type: file
+    path: content/events.json
+    format: json
+    fields:
+      - name: events
+        label: Events
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: date, label: Date, type: date }
+          - { name: endDate, label: End date (optional), type: date }
+          - { name: time, label: Time, type: string }
+          - { name: venue, label: Venue, type: string }
+          - { name: type, label: "Type (Workshop, Camp, Recital)", type: string }
+          - { name: description, label: Description, type: text }
+          - { name: image, label: Image, type: image }
+          - { name: registrationUrl, label: Registration link, type: string }
+
+  # ───────────── Testimonials ─────────────
+  - name: testimonials
+    label: Testimonials
+    type: file
+    path: content/testimonials.json
+    format: json
+    fields:
+      - name: testimonials
+        label: "Testimonials (only with the person's permission)"
+        type: object
+        list: true
+        fields:
+          - { name: quote, label: Quote, type: text }
+          - { name: name, label: Name, type: string }
+          - { name: role, label: "Role (e.g. Parent of a student)", type: string }
+          - { name: photo, label: Photo (optional), type: image }
+
+  # ───────────── Gallery ─────────────
+  - name: gallery
+    label: Gallery
+    type: file
+    path: content/gallery.json
+    format: json
+    fields:
+      - name: photos
+        label: Photographs
+        type: object
+        list: true
+        fields:
+          - { name: src, label: Photograph, type: image }
+          - { name: alt, label: Description for screen readers (alt text), type: string }
+          - { name: caption, label: Caption, type: string }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [Founder, Performance, Students, Classroom, Events]
+          - { name: width, label: Width in pixels (optional), type: number }
+          - { name: height, label: Height in pixels (optional), type: number }
+          - { name: credit, label: Photographer credit, type: string }
+      - name: videos
+        label: Videos
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - name: platform
+            label: Platform
+            type: select
+            options:
+              values: [instagram, facebook]
+          - { name: url, label: Video URL, type: string }
+          - { name: poster, label: Cover image, type: image }
+          - { name: posterAlt, label: Cover description, type: string }
+
+  # ───────────── Performances ─────────────
+  - name: performances
+    label: Performances & productions
+    type: file
+    path: content/performances.json
+    format: json
+    fields:
+      - name: productions
+        label: Productions
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: year, label: Year, type: string }
+          - { name: place, label: Place, type: string }
+          - { name: summary, label: Summary, type: text }
+          - { name: image, label: Image, type: image }
+          - { name: imageAlt, label: Image description, type: string }
+      - name: upcoming
+        label: Upcoming performances
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: date, label: Date, type: string }
+          - { name: venue, label: Venue, type: string }
+          - { name: detail, label: Detail, type: text }
+
+  # ───────────── Achievements ─────────────
+  - name: achievements
+    label: Achievements
+    type: file
+    path: content/achievements.json
+    format: json
+    fields:
+      - name: milestones
+        label: Founder and academy milestones (timeline, in order)
+        type: object
+        list: true
+        fields:
+          - { name: year, label: Year, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: detail, label: Detail, type: text }
+          - name: kind
+            label: Kind
+            type: select
+            options:
+              values: [Training, Honour, Performance, Record, Academy]
+      - name: students
+        label: Student achievements
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Achievement, type: string }
+          - { name: student, label: "Student name (only with consent)", type: string }
+          - { name: year, label: Year, type: string }
+          - { name: detail, label: Detail, type: text }
+          - { name: image, label: Image, type: image }
+
+  # ───────────── Faculty ─────────────
+  - name: faculty
+    label: Faculty
+    type: file
+    path: content/faculty.json
+    format: json
+    fields:
+      - name: faculty
+        label: Teachers
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: role, label: Role, type: string }
+          - { name: bio, label: Short biography, type: text }
+          - { name: photo, label: Photo, type: image }
+
+  # ───────────── Press ─────────────
+  - name: press
+    label: Press
+    type: file
+    path: content/press.json
+    format: json
+    fields:
+      - name: press
+        label: Press coverage
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Headline, type: string }
+          - { name: publication, label: Publication, type: string }
+          - { name: date, label: Date, type: string }
+          - { name: url, label: Link, type: string }
+
+  # ───────────── Knowledge Centre (blog) ─────────────
+  - name: blog
+    label: Knowledge Centre articles
+    type: collection
+    path: content/blog
+    filename: '{primary}.md'
+    view:
+      fields: [title, category, date]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date }
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: [Mohiniyattam, Bharatanatyam, Technique, Music, Academy news]
+      - { name: author, label: Author, type: string, default: Gouridharpana Academy }
+      - { name: excerpt, label: Short summary, type: text }
+      - { name: cover, label: Cover image, type: image }
+      - { name: coverAlt, label: Cover description, type: string }
+      - { name: draft, label: Draft (hide from the site), type: boolean }
+      - { name: body, label: Article, type: rich-text }

@@ -1,0 +1,56 @@
+{
+  "name": "Gouridharpana Dance Academy",
+  "shortName": "Gouridharpana",
+  "tagline": "Preserving Tradition. Celebrating Expression. Inspiring Generations.",
+  "description": "Gouridharpana Dance Academy teaches Mohiniyattam and Bharatanatyam in Thrissur and Kodungallur, Kerala, and online. Founded by Dr. Kalamandalam Dhanusha Sanyal.",
+  "founder": {
+    "name": "Dr. Kalamandalam Dhanusha Sanyal",
+    "role": "Founder & Guru",
+    "instagram": "https://www.instagram.com/kalamandalamdhanusha/",
+    "instagramHandle": "@kalamandalamdhanusha"
+  },
+  "contact": {
+    "email": "gouridharpana@gmail.com",
+    "phone": "+91 98473 80754",
+    "phoneHref": "+919847380754",
+    "whatsapp": "919847380754",
+    "landline": "0480-2806857",
+    "landlineHref": "+914802806857",
+    "timings": "On enquiry"
+  },
+  "centres": [
+    {
+      "name": "Thrissur centre",
+      "street": "Crescent Building, Musjid Road, Kokkalai",
+      "locality": "Thrissur",
+      "region": "Kerala",
+      "postalCode": "",
+      "country": "IN",
+      "mapQuery": "Crescent Building, Musjid Road, Kokkalai, Thrissur, Kerala"
+    },
+    {
+      "name": "Kodungallur centre",
+      "street": "Shanthi Complex, Chandapura",
+      "locality": "Kodungallur",
+      "region": "Kerala",
+      "postalCode": "680664",
+      "country": "IN",
+      "mapQuery": "Shanthi Complex, Chandapura, Kodungallur 680664, Kerala"
+    }
+  ],
+  "social": {
+    "instagram": "https://www.instagram.com/gouridharpana_thrissur/",
+    "instagramHandle": "@gouridharpana_thrissur"
+  },
+  "hero": {
+    "image": "/images/guru-stage-hero.jpg",
+    "imageAlt": "A Mohiniyattam dancer on stage before a red mural",
+    "imageCredit": "Photograph: Sharath Photography",
+    "videoSrc": "",
+    "videoPoster": "/images/guru-stage-hero.jpg"
+  },
+  "admissions": {
+    "open": true,
+    "note": "Batch times, fees and seat availability are shared on enquiry."
+  }
+}

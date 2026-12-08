@@ -1,0 +1,21 @@
+{
+  "productions": [
+    {
+      "title": "Kundalinippattu: the record performance",
+      "year": "2020",
+      "place": "Thrissur",
+      "summary": "A Guinness World Records title for the Largest Mohiniyattam dance: 4,210 dancers performing together to Kundalinippattu for 14 minutes 29 seconds on 18 January 2020. Dr. Kalamandalam Dhanusha Sanyal was one of its organisers.",
+      "image": "/images/watch-temple-stage.jpg",
+      "imageAlt": "The founder on stage in Thrissur"
+    },
+    {
+      "title": "Daivadasakam",
+      "year": "2018",
+      "place": "",
+      "summary": "A mass performance of Daivadasakam with more than 1,500 dancers.",
+      "image": "/images/academy-ensemble.jpg",
+      "imageAlt": "The founder with Gouridharpana students in Mohiniyattam costume"
+    }
+  ],
+  "upcoming": []
+}

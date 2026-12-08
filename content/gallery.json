@@ -1,0 +1,22 @@
+{
+  "photos": [
+    { "src": "/images/guru-stage-hero.jpg", "alt": "A Mohiniyattam dancer on stage before a red mural", "caption": "On stage", "category": "Performance", "width": 1200, "height": 889, "credit": "Sharath Photography" },
+    { "src": "/images/guru-performance.jpg", "alt": "The founder in full Mohiniyattam costume, in a stage pose", "caption": "The founder in Mohiniyattam costume", "category": "Founder", "width": 453, "height": 677, "credit": "" },
+    { "src": "/images/guru-teaching.jpg", "alt": "The guru correcting a student's posture in the studio", "caption": "Correcting posture in the studio", "category": "Classroom", "width": 415, "height": 739, "credit": "" },
+    { "src": "/images/watch-temple-stage.jpg", "alt": "Dr. Kalamandalam Dhanusha Sanyal performing on a stage in Thrissur", "caption": "On stage, Thrissur", "category": "Performance", "width": 900, "height": 711, "credit": "" },
+    { "src": "/images/guru-portrait-salangai.jpg", "alt": "Dr. Kalamandalam Dhanusha Sanyal holding her salangai ankle bells", "caption": "With her salangai (ankle bells)", "category": "Founder", "width": 403, "height": 496, "credit": "" },
+    { "src": "/images/disciple-vaiga-guruvayur.jpg", "alt": "A disciple of the academy performing Mohiniyattam at Guruvayur Temple", "caption": "A disciple at Guruvayur Temple", "category": "Students", "width": 335, "height": 597, "credit": "" },
+    { "src": "/images/watch-class.jpg", "alt": "A class in progress at Gouridharpana Dance Academy", "caption": "A class in progress", "category": "Classroom", "width": 415, "height": 481, "credit": "" },
+    { "src": "/images/student-kalolsavam.jpg", "alt": "A Gouridharpana student in performance", "caption": "A student in performance", "category": "Students", "width": 494, "height": 619, "credit": "" },
+    { "src": "/images/watch-panchami.jpg", "alt": "The founder dancing Panchami", "caption": "Panchami", "category": "Performance", "width": 453, "height": 440, "credit": "" },
+    { "src": "/images/guru-portrait.jpg", "alt": "Portrait of Dr. Kalamandalam Dhanusha Sanyal in a pink saree", "caption": "Portrait of the founder", "category": "Founder", "width": 447, "height": 447, "credit": "" },
+    { "src": "/images/watch-guruvayur.jpg", "alt": "Dr. Kalamandalam Dhanusha Sanyal performing at Guruvayoor Sri Krishna Temple", "caption": "At Guruvayoor Sri Krishna Temple", "category": "Performance", "width": 302, "height": 418, "credit": "" },
+    { "src": "/images/academy-ensemble.jpg", "alt": "The founder with Gouridharpana students in Mohiniyattam costume", "caption": "The founder with students", "category": "Students", "width": 547, "height": 365, "credit": "" }
+  ],
+  "videos": [
+    { "title": "Panchami", "platform": "instagram", "url": "https://www.instagram.com/reel/Dd_uzFrNxrm/", "poster": "/images/watch-panchami.jpg", "posterAlt": "The founder dancing Panchami" },
+    { "title": "At Guruvayoor Sri Krishna Temple", "platform": "instagram", "url": "https://www.instagram.com/reel/DbaY-pJP1h1/", "poster": "/images/watch-guruvayur.jpg", "posterAlt": "The founder performing at Guruvayoor Sri Krishna Temple" },
+    { "title": "Mohiniyattam performance", "platform": "facebook", "url": "https://www.facebook.com/kalamandalam.dhanusha/videos/1942390873256062", "poster": "/images/watch-temple-stage.jpg", "posterAlt": "The founder on stage" },
+    { "title": "From the academy", "platform": "facebook", "url": "https://www.facebook.com/dhanusha.sanyal/videos/1526207148959461", "poster": "/images/watch-class.jpg", "posterAlt": "A class at the academy" }
+  ]
+}
